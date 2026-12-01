@@ -1,10 +1,8 @@
 '''
-This is a game to raise awareness of classroom phone distractions and it leads you through 4 years of high school in 4 levels
+- A website gives information about dangerous buildings and show the data in charts
+- Main python file
 
 Using Streamlit and Pandas modules
-
-License of Creative Common: GWHS Way to Graduate game by Thanh Cao is marked CC0 1.0 Universal
-
 '''
 
 import streamlit as st

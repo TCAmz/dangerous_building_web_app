@@ -1,10 +1,8 @@
 '''
-This is a game to raise awareness of classroom phone distractions and it leads you through 4 years of high school in 4 levels
+- A website gives information about dangerous buildings and show the data in charts
+- Data page
 
-Using pygame-ce
-
-License of Creative Common: GWHS Way to Graduate game by Thanh Cao is marked CC0 1.0 Universal
-
+Using Streamlit and Pandas modules
 '''
 
 import streamlit as st
@@ -13,6 +11,7 @@ import pandas as pd
 
 st.title("Dangerous Building Data Page")
 
+#create dataframe for each file 
 data2021_zipcode_file = "assets/data/danger_building_data_2021_pivot.csv"
 data2022_zipcode_file = "assets/data/danger_building_data_2022_pivot.csv"
 data2023_zipcode_file = "assets/data/danger_building_data_2023_pivot.csv"
@@ -40,12 +39,15 @@ data2024 = backend.create_df(data2024_file)
 data2025 = backend.create_df(data2025_file)
 
 
+# divide pages into columns format
 col1, col2 = st.columns(2)
 with col1:
+    #Buttons to get input from user
     with st.container(horizontal=True):
         action = st.menu_button("Year", options=["2021", "2022", "2023", "2024", "2025"])
         sort = st.menu_button("Sort", options=["Zip Code", "Case Number"])
-    
+
+    #Check the input and display data chart
     if action == "2021":
         mean = round(data2021_zipcode["COUNT of zipcode"].mean())
         median = round(data2021_zipcode["COUNT of zipcode"].median())
@@ -106,21 +108,26 @@ with col1:
             st.bar_chart(data2021_zipcode, x = "zipcode", y="COUNT of zipcode")
         else:
             st.bar_chart(data2021_zipcode, x = "zipcode", y="COUNT of zipcode", sort= "-COUNT of zipcode")
-    
+
+    #display measures
     mean_col, median_col, range_col = st.columns(3)
     mean_col.metric("Mean", str(mean))
     median_col.metric("Median", str(median))
     range_col.metric("Range", str(range))
 
+#chart text
 with col2:
     st.subheader("This chart breaks down the dangerous building records by ZIPcode. Use the (Year) to show data for each year, it also can be sorted by zipcode or case number with (Sort). :yellow-background[All data is based on records of 311, it may not show the exact number.]")
 
 
-
+#another columns below the first
 col3, col4 = st.columns(2)
 
+#text
 with col3:
     st.subheader("In Philadelphia, the three areas South, Southwest, and the central have recorded the most cases of dangerous buildings. Population may be one of the reasons for this trend. However, these areas should be noticed to fix or remove to keep citizens safe. You can use your mouse to drag around and zoom in and out to explore this map. :yellow-background[Dots on the map might not show the exact location.]")
+
+#display the map based on input
 with col4:
     if action =="2021":
         st.subheader("Map for 2021")
