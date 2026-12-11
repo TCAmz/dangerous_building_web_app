@@ -11,11 +11,9 @@
 
 System Requirements
 To run this project, your computer will need:
-\n-Operating System: Any
-\n-Python Version: Pythonn3.8 or higher
-\n-Required Libraries/Packages:
-+ Pandas
-+ Streamlit
++Operating System: Any
++Python Version: Pythonn3.8 or higher
++Required Libraries/Packages: Pandas, Streamlit
 
 ##How to Load and Run the Project
 Follow these steps to get the project running on your computer:
