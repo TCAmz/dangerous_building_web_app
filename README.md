@@ -4,6 +4,7 @@
 [Write 2–4 sentences explaining what your Python program does. What problem does it solve, or what game/tool did you create?]
 
 ##Key Features
+
 -Show collected data with bar charts
 -Calculate the trend of the data
 -Interactable map
