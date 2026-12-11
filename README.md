@@ -1,21 +1,21 @@
-# dangerous Building Web App
+# Dangerous Building Web App
 
-##Description
+## Description
 [Write 2–4 sentences explaining what your Python program does. What problem does it solve, or what game/tool did you create?]
 
-##Key Features
+## Key Features
 
--Show collected data with bar charts
--Calculate the trend of the data
--Interactable map
++ Show collected data with bar charts
++ Calculate the trend of the data
++ Interactable map
 
 System Requirements
 To run this project, your computer will need:
-Operating System: Any
-Python Version: Pythonn3.8 or higher
-Required Libraries/Packages:
--Pandas
--Streamlit
++Operating System: Any
++Python Version: Pythonn3.8 or higher
++Required Libraries/Packages:
+++ Pandas
+++ Streamlit
 
 ##How to Load and Run the Project
 Follow these steps to get the project running on your computer:
