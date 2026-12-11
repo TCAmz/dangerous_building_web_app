@@ -18,18 +18,30 @@ To run this project, your computer will need:
 ## How to Load and Run the Project
 Follow these steps to get the project running on your computer:
 ### Download the Project
--Download the project files (or clone the repository) to a folder on your computer.
--(Optional: If using Git, include the command below)
+- Download the project files (or clone the repository) to a folder on your computer.
+- (Optional: If using Git, include the command below)
 
 ``` sh
 git clone https://github.com/TCAmz/dangerous_building_web_app.git
 ```
-Open your Terminal or Command Prompt
-Navigate to the folder where you saved the project:
+
+### Open your Terminal or Command Prompt
+- Navigate to the folder where you saved the project:
+- 
+```sh
 cd [path/to/your/project-folder]
-Install Required Libraries (Skip this step if no external libraries are required)
+```
+
+
+### Install Required Libraries 
 Run the following command to install the needed packages:
-pip install [library-name]
+``` sh
+pip install strealit
+```
+
+```sh
+pip install pandas
+```
 Run the Program
 Start the Python script by typing:
 python [main_file_name.py]
