@@ -22,6 +22,7 @@ Follow these steps to get the project running on your computer:
 -(Optional: If using Git, include the command below)
 
 ''' sh
+
 git clone https://github.com/TCAmz/dangerous_building_web_app.git
 '''
 Open your Terminal or Command Prompt
