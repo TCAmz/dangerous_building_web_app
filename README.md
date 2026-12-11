@@ -15,12 +15,13 @@ To run this project, your computer will need:
 + Python Version: Python 3.8 or higher
 + Required Libraries/Packages: Pandas, Streamlit
 
-##How to Load and Run the Project
+## How to Load and Run the Project
 Follow these steps to get the project running on your computer:
-###Download the Project
+### Download the Project
 -Download the project files (or clone the repository) to a folder on your computer.
 -(Optional: If using Git, include the command below)
-'''sh
+
+''' sh
 git clone https://github.com/TCAmz/dangerous_building_web_app.git
 '''
 Open your Terminal or Command Prompt
