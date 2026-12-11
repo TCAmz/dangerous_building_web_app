@@ -21,10 +21,9 @@ Follow these steps to get the project running on your computer:
 -Download the project files (or clone the repository) to a folder on your computer.
 -(Optional: If using Git, include the command below)
 
-''' sh
-
+``` sh
 git clone https://github.com/TCAmz/dangerous_building_web_app.git
-'''
+```
 Open your Terminal or Command Prompt
 Navigate to the folder where you saved the project:
 cd [path/to/your/project-folder]
