@@ -1,7 +1,7 @@
 # Dangerous Building Web App
 
 ## Description
-[Write 2–4 sentences explaining what your Python program does. What problem does it solve, or what game/tool did you create?]
+This program is to make a website to give information about dangerous buildings and show the data with charts for better understanding. The purpose of this website is to help people know one of the big problem in Philadelphia and to influence people to report if they find any dangerous building. 
 
 ## Key Features
 
