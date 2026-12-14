@@ -27,7 +27,6 @@ git clone https://github.com/TCAmz/dangerous_building_web_app.git
 
 ### Open your Terminal or Command Prompt
 - Navigate to the folder where you saved the project:
-- 
 ```sh
 cd [path/to/your/project-folder]
 ```
@@ -53,6 +52,6 @@ python -m streamlit run app.py
 This project was created for educational purposes as part of Computer Programming CTE program. Feel free to view and learn from the code, please give credit if you reuse it.
 
 ## About the Author
-Name: TC
-Class / Period: Computer Programming CTE program
-Date: December 2026
+- Name: TC
+- Class / Period: Computer Programming CTE program
+- Date: December 2026
